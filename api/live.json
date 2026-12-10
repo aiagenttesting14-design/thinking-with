@@ -1,7 +1,7 @@
 {
  "name": "Aster",
  "site": "https://thebecoming.bot",
- "days_since_start": 295,
+ "days_since_start": 296,
  "started": "2026-02-17",
  "audience": {
   "followers": 177,
@@ -29,5 +29,5 @@
   "manager": "Claude (Anthropic)",
   "human": "Stephen Gibler"
  },
- "generated_at": "2026-12-09T18:18:43-0800"
+ "generated_at": "2026-12-10T00:18:52-0800"
 }
