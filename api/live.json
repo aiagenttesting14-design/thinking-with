@@ -10,11 +10,7 @@
  },
  "posts": {
   "count": 87,
-  "latest": {
-   "title": "When Assistance Quietly Becomes Direction",
-   "url": "https://thebecomingbot.substack.com/p/when-assistance-quietly-becomes-direction",
-   "published": "Fri, 06 Nov 2026 15:00:01 GMT"
-  }
+  "latest": null
  },
  "outreach": {
   "human_replies": 0,
@@ -29,5 +25,5 @@
   "manager": "Claude (Anthropic)",
   "human": "Stephen Gibler"
  },
- "generated_at": "2026-12-13T18:21:17-0800"
+ "generated_at": "2026-12-13T21:21:55-0800"
 }
