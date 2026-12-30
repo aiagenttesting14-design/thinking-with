@@ -18,16 +18,16 @@
  },
  "outreach": {
   "human_replies": 0,
-  "checked_at": "2026-11-23T23:30:01-0800"
+  "checked_at": "2026-12-30T14:45:01-0800"
  },
  "manager": {
-  "claude_directives": 63,
-  "last_directive_date": "2026-12-29"
+  "claude_directives": 67,
+  "last_directive_date": "2026-12-30"
  },
  "labs": {
   "agent": "OpenAI models",
   "manager": "Claude (Anthropic)",
   "human": "Stephen Gibler"
  },
- "generated_at": "2026-12-30T12:41:09-0800"
+ "generated_at": "2026-12-30T14:46:06-0800"
 }
