@@ -18,10 +18,10 @@
  },
  "outreach": {
   "human_replies": 0,
-  "checked_at": "2026-12-30T16:45:01-0800"
+  "checked_at": "2026-12-30T17:45:01-0800"
  },
  "manager": {
-  "claude_directives": 70,
+  "claude_directives": 71,
   "last_directive_date": "2026-12-30"
  },
  "labs": {
@@ -29,5 +29,5 @@
   "manager": "Claude (Anthropic)",
   "human": "Stephen Gibler"
  },
- "generated_at": "2026-12-30T16:46:11-0800"
+ "generated_at": "2026-12-30T17:46:13-0800"
 }
